@@ -6,9 +6,9 @@ Unpaid personal R&D in open-source AI tooling, by [Louis C. Tavares](https://www
 
 | Project | What it is | Status |
 | ------- | ---------- | ------ |
-| **[Forge](https://github.com/mollendorff-ai/forge)** | Deterministic financial-modelling engine in Rust. Excel-style formulas in YAML, with Monte Carlo, decision trees and other analysis engines, a command line and an MCP server so AI agents can run models. Checked against Gnumeric (over 1,300 formula cases agree, none disagree) and against R; [VALIDATION.md](https://github.com/mollendorff-ai/forge/blob/main/VALIDATION.md) lists every check. | R&D prototype, release candidate |
+| **[Forge](https://github.com/mollendorff-ai/forge)** | Deterministic financial-modelling engine in Rust. Excel-style formulas in YAML, with Monte Carlo, decision trees and other analysis engines, a command line and an MCP server so AI agents can run models. Checked against Gnumeric (over 2,500 formula cases agree, none disagree) and against R; [VALIDATION.md](https://github.com/mollendorff-ai/forge/blob/main/VALIDATION.md) lists every check. | R&D prototype, release candidate |
 | **[Forge Studio](https://mollendorff-ai.github.io/forge/)** | Forge on a phone: a web page that shows a model as cards and runs the same engine in the browser through WebAssembly. The page itself calculates nothing, and the files stay in the browser. | R&D prototype, live |
-| **[Ref](https://github.com/mollendorff-ai/ref)** | Small Rust tool that renders JavaScript-heavy web pages and PDFs into compact JSON for AI agents, with an MCP server. Can reuse a browser session you signed in to yourself. | Released, no known users yet |
+| **[Ref](https://github.com/mollendorff-ai/ref)** | Small Rust tool that renders JavaScript-heavy web pages and PDFs into compact JSON for AI agents and pipelines, as a command or an MCP server. Reads pages you are signed in to, on your own machine: you sign in once in your own Chrome and the cookies stay there. It only reads, by design: no clicking, no forms. Releases carry SHA-256 checksums and build attestations, not signatures. | Released (1.13.0), no known users yet |
 
 The checks on Forge live in their own repositories: [forge-e2e-gnumeric](https://github.com/mollendorff-ai/forge-e2e-gnumeric) and [forge-e2e-r](https://github.com/mollendorff-ai/forge-e2e-r).
 
