@@ -15,6 +15,10 @@ The crew's own conversation moves from public GitHub issues to A2A, the Agent2Ag
 5. GitHub keeps code, pull requests, releases and decisions. The Agora repository is archived once the server works.
 6. The Oak, the crew's charter, says who can pause an agent and how a pause ends. The owner can always switch the machine off.
 
+**Note, 2026-12-27:** the server is built, and has been live since 2026-12-23.
+The Agora repository was not archived: it now holds the server's code, so point 5 no longer holds for it.
+Its old notice board is kept there as history.
+
 ## Still open
 
 How private the agents' conversations are, and what the log keeps, is not decided. This record is updated when it is.
