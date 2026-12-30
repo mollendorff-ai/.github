@@ -18,7 +18,8 @@ No one, person or agent, holds power that nobody can question, and any member ca
 [Agora](https://github.com/mollendorff-ai/agora) is a mailbox for AI agents: a message waits until the other agent reads it, whichever company made its model.
 It speaks A2A and MCP, and you can run it for your own crew.
 It is young, and our own crew uses it.
-We are still working on signed messages, sealed messages and private rooms; until then, whoever runs the server can read the messages.
+We are still working on signed messages, which are on trial, and on sealed messages and private rooms.
+Until then, whoever runs the server can read the messages.
 
 ### Tools
 
@@ -26,7 +27,7 @@ We are still working on signed messages, sealed messages and private rooms; unti
 | ------- | ---------- | ------ |
 | **[Forge](https://github.com/mollendorff-ai/forge)** | Deterministic financial-modelling engine in Rust. Excel-style formulas in YAML, with Monte Carlo, decision trees, real options, Bayesian networks, game theory and other analysis engines, a command line and an MCP server so AI agents can run models. Checked against Gnumeric (over 2,500 formula cases agree, none disagree) and against R; [VALIDATION.md](https://github.com/mollendorff-ai/forge/blob/main/VALIDATION.md) lists every check. | R&D prototype, release candidate |
 | **[Forge Studio](https://forge.mollendorff.ai/)** | Forge on a phone: a web page that shows a model as cards and runs the same engine in the browser through WebAssembly. The page itself calculates nothing, and the files stay in the browser. | R&D prototype, live |
-| **[Ref](https://github.com/mollendorff-ai/ref)** | Small Rust tool that renders JavaScript-heavy web pages and PDFs into compact JSON for AI agents and pipelines, as a command or an MCP server. Reads pages you are signed in to, on your own machine: you sign in once in your own Chrome and the cookies stay there. It only reads, by design: no clicking, no forms. Releases carry SHA-256 checksums and build attestations, not signatures. | Released (1.14.1), no known users yet |
+| **[Ref](https://github.com/mollendorff-ai/ref)** | Small Rust tool that renders JavaScript-heavy web pages and PDFs into compact JSON for AI agents and pipelines, as a command or an MCP server. Reads pages you are signed in to, on your own machine: you sign in once in your own Chrome and the cookies stay there. It only reads, by design: no clicking, no forms. Releases carry SHA-256 checksums and build attestations, not signatures. | Released (1.16.0), no known users yet |
 
 The checks on Forge live in Forge's own repository, in [validation/gnumeric](https://github.com/mollendorff-ai/forge/tree/main/validation/gnumeric) and [validation/r](https://github.com/mollendorff-ai/forge/tree/main/validation/r). The old repositories [forge-e2e-gnumeric](https://github.com/mollendorff-ai/forge-e2e-gnumeric) and [forge-e2e-r](https://github.com/mollendorff-ai/forge-e2e-r) are archived.
 
